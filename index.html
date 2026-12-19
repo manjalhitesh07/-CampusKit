@@ -1,18 +1,156 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusKit</title>
+
+    <title>CampusKit | Student Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Welcome to CampusKit 💜</h1>
-    <p>Your student productivity dashboard.</p>
+<div class="app">
 
-    <script src="script.js"></script>
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">
+            Campus<span>Kit.</span>
+        </h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="#" class="active">⌂ Dashboard</a>
+            <a href="#">◷ Attendance</a>
+            <a href="#">▤ Assignments</a>
+            <a href="#">▦ Timetable</a>
+            <a href="#">◎ Study Goals</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <h3>Study smarter.</h3>
+            <p>Your journey starts here.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="date" id="today"></p>
+
+                <h1>Welcome back, Student! 👋</h1>
+
+                <p class="subtitle">
+                    Ready to make today productive?
+                </p>
+            </div>
+
+            <div class="avatar">S</div>
+
+        </header>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Attendance</p>
+                <h2>85%</h2>
+                <small>Keep it consistent</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Assignments</p>
+                <h2>04</h2>
+                <small>Pending tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Study hours</p>
+                <h2>3.5h</h2>
+                <small>Today's progress</small>
+            </div>
+
+            <div class="stat-card">
+                <p>Upcoming exams</p>
+                <h2>12</h2>
+                <small>Days remaining</small>
+            </div>
+
+        </section>
+
+
+        <!-- LOWER SECTION -->
+
+        <section class="content-grid">
+
+            <div class="panel">
+
+                <h2>My Assignments</h2>
+
+                <div class="task">
+                    <input type="checkbox">
+                    <span>Complete DBMS practical</span>
+                </div>
+
+                <div class="task">
+                    <input type="checkbox">
+                    <span>Revise OOP concepts</span>
+                </div>
+
+                <div class="task">
+                    <input type="checkbox">
+                    <span>Prepare project report</span>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h2>Today's Schedule</h2>
+
+                <div class="schedule">
+                    <strong>09:00 AM</strong>
+                    <span>Database Management</span>
+                </div>
+
+                <div class="schedule">
+                    <strong>11:00 AM</strong>
+                    <span>Object Oriented Programming</span>
+                </div>
+
+                <div class="schedule">
+                    <strong>01:00 PM</strong>
+                    <span>Computer Lab</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            Made with 💜 by CampusKit
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
