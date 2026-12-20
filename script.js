@@ -2,6 +2,21 @@
 // Welcome message
 console.log("Welcome to CampusKit!");
 
+// Connect CampusKit to Supabase
+
+const supabaseUrl = "https://mlskebweetcvsoszihlv.supabase.co";
+
+const supabaseKey = "sb_publishable_gfXHN1iJIkHhYClIk7WU9g_RGPRAeNJ";
+
+// Create Supabase connection
+const supabaseClient = window.supabase.createClient(
+    supabaseUrl,
+    supabaseKey
+);
+
+console.log("CampusKit connected to Supabase!");
+
+
 // Display today's date
 const todayElement = document.getElementById("today");
 
